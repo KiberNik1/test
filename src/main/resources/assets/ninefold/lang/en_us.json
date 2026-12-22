@@ -1,0 +1,9 @@
+{
+ "key.categories.ninefold": "Ninefold Arena",
+ "key.ninefold.reload": "Reload",
+ "key.ninefold.last_weapon": "Previous weapon",
+ "key.ninefold.team_menu": "Team menu",
+ "key.ninefold.loadout_menu": "Loadout menu",
+ "entity.ninefold.building": "Building",
+ "entity.ninefold.shot": "Projectile"
+}

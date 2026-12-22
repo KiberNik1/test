@@ -1,0 +1,182 @@
+{
+ "fire_splitter": {
+  "sounds": [
+   "ninefold:fire_splitter"
+  ]
+ },
+ "fire_sidearm": {
+  "sounds": [
+   "ninefold:fire_sidearm"
+  ]
+ },
+ "fire_driftwood": {
+  "sounds": [
+   "ninefold:fire_driftwood"
+  ]
+ },
+ "fire_skytube": {
+  "sounds": [
+   "ninefold:fire_skytube"
+  ]
+ },
+ "fire_pumpgun": {
+  "sounds": [
+   "ninefold:fire_pumpgun"
+  ]
+ },
+ "fire_spade": {
+  "sounds": [
+   "ninefold:fire_spade"
+  ]
+ },
+ "fire_kiln": {
+  "sounds": [
+   "ninefold:fire_kiln"
+  ]
+ },
+ "fire_hearth_axe": {
+  "sounds": [
+   "ninefold:fire_hearth_axe"
+  ]
+ },
+ "fire_lobber": {
+  "sounds": [
+   "ninefold:fire_lobber"
+  ]
+ },
+ "fire_tacker": {
+  "sounds": [
+   "ninefold:fire_tacker"
+  ]
+ },
+ "fire_flask": {
+  "sounds": [
+   "ninefold:fire_flask"
+  ]
+ },
+ "fire_rotary": {
+  "sounds": [
+   "ninefold:fire_rotary"
+  ]
+ },
+ "fire_knuckles": {
+  "sounds": [
+   "ninefold:fire_knuckles"
+  ]
+ },
+ "fire_spanner": {
+  "sounds": [
+   "ninefold:fire_spanner"
+  ]
+ },
+ "fire_build_tablet": {
+  "sounds": [
+   "ninefold:fire_build_tablet"
+  ]
+ },
+ "fire_scrap_tablet": {
+  "sounds": [
+   "ninefold:fire_scrap_tablet"
+  ]
+ },
+ "fire_darter": {
+  "sounds": [
+   "ninefold:fire_darter"
+  ]
+ },
+ "fire_lifeline": {
+  "sounds": [
+   "ninefold:fire_lifeline"
+  ]
+ },
+ "fire_surgical_saw": {
+  "sounds": [
+   "ninefold:fire_surgical_saw"
+  ]
+ },
+ "fire_longbarrel": {
+  "sounds": [
+   "ninefold:fire_longbarrel"
+  ]
+ },
+ "fire_buzz_smg": {
+  "sounds": [
+   "ninefold:fire_buzz_smg"
+  ]
+ },
+ "fire_machete": {
+  "sounds": [
+   "ninefold:fire_machete"
+  ]
+ },
+ "fire_sixshooter": {
+  "sounds": [
+   "ninefold:fire_sixshooter"
+  ]
+ },
+ "fire_jammer": {
+  "sounds": [
+   "ninefold:fire_jammer"
+  ]
+ },
+ "fire_stiletto": {
+  "sounds": [
+   "ninefold:fire_stiletto"
+  ]
+ },
+ "fire_mask_kit": {
+  "sounds": [
+   "ninefold:fire_mask_kit"
+  ]
+ },
+ "fire_veil_watch": {
+  "sounds": [
+   "ninefold:fire_veil_watch"
+  ]
+ },
+ "reload": {
+  "sounds": [
+   "ninefold:reload"
+  ]
+ },
+ "explode": {
+  "sounds": [
+   "ninefold:explode"
+  ]
+ },
+ "hit": {
+  "sounds": [
+   "ninefold:hit"
+  ]
+ },
+ "crit": {
+  "sounds": [
+   "ninefold:crit"
+  ]
+ },
+ "jump": {
+  "sounds": [
+   "ninefold:jump"
+  ]
+ },
+ "airblast": {
+  "sounds": [
+   "ninefold:airblast"
+  ]
+ },
+ "build": {
+  "sounds": [
+   "ninefold:build"
+  ]
+ },
+ "surge": {
+  "sounds": [
+   "ninefold:surge"
+  ]
+ },
+ "empty": {
+  "sounds": [
+   "ninefold:empty"
+  ]
+ }
+}
